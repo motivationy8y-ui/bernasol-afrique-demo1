@@ -1,0 +1,509 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123d2b">
+  <meta name="description" content="Bernasol Afrique accompagne vos projets solaires au Sénégal : autoconsommation, batteries lithium, pompage solaire et solutions thermiques.">
+  <meta property="og:title" content="Bernasol Afrique — L'énergie solaire, durablement">
+  <meta property="og:description" content="Découvrez les solutions solaires Bernasol Afrique au Sénégal.">
+  <meta property="og:type" content="website">
+  <title>Bernasol Afrique — Solutions solaires au Sénégal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--forest:#123d2b;--forest2:#1d563c;--gold:#c59b45;--cream:#f7f5ee;--ink:#17231c;--muted:#66736a;--white:#fff;--line:#e6e9e2;--shadow:0 18px 50px rgba(18,61,43,.11);--radius:22px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{margin:0;background:#fff;color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    img{display:block;width:100%;object-fit:cover}
+    button,a{-webkit-tap-highlight-color:transparent}
+    button{font:inherit}
+    .container{width:min(1160px,calc(100% - 44px));margin:auto}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--gold);font-size:.76rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+    .eyebrow:before{content:"";width:28px;height:1px;background:currentColor}
+    h1,h2,h3{font-family:"Playfair Display",serif;line-height:1.12;margin:0;color:var(--forest)}
+    h1{font-size:clamp(2.65rem,6vw,5.35rem);letter-spacing:-.04em}
+    h2{font-size:clamp(2rem,4vw,3.35rem);letter-spacing:-.025em}
+    h3{font-size:1.45rem}
+    p{margin:0;color:var(--muted)}
+    .section{padding:100px 0}
+    .section-head{max-width:700px;margin-bottom:46px}
+    .section-head h2{margin:14px 0 16px}
+    .section-head p{font-size:1.05rem}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 23px;border-radius:999px;font-weight:700;transition:.25s ease;border:1px solid transparent}
+    .btn-primary{background:var(--gold);color:#17231c}
+    .btn-primary:hover{background:#d7b56f;transform:translateY(-2px)}
+    .btn-outline{border-color:rgba(255,255,255,.55);color:#fff}
+    .btn-outline:hover{background:#fff;color:var(--forest)}
+    .btn-dark{background:var(--forest);color:#fff}
+    .btn-dark:hover{background:var(--forest2);transform:translateY(-2px)}
+    .topbar{background:var(--forest);color:#e9eee9;font-size:.82rem}
+    .topbar-inner{display:flex;justify-content:space-between;gap:18px;padding:9px 0}
+    .topbar a{color:#f1d79e}
+    .header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(14px);border-bottom:1px solid rgba(230,233,226,.8)}
+    .nav-wrap{height:78px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .brand{display:flex;align-items:center;gap:12px;min-width:190px}
+    .brand-mark{width:43px;height:43px;border-radius:14px;background:var(--forest);display:grid;place-items:center;color:var(--gold);font-family:"Playfair Display",serif;font-weight:800;font-size:1.15rem}
+    .brand-name{font-family:"Playfair Display",serif;color:var(--forest);font-size:1.1rem;font-weight:700;line-height:1.05}
+    .brand-name small{display:block;font:700 .58rem "DM Sans",sans-serif;letter-spacing:.22em;color:var(--gold);margin-top:5px}
+    .nav{display:flex;align-items:center;gap:26px}
+    .nav a{font-size:.88rem;font-weight:600;color:#46544b;transition:.2s}
+    .nav a:hover{color:var(--gold)}
+    .nav-cta{min-height:44px;padding:0 18px;font-size:.84rem}
+    .menu-btn{display:none;border:0;background:var(--cream);color:var(--forest);width:44px;height:44px;border-radius:12px;font-size:1.35rem}
+
+    /* Accueil */
+    .hero{position:relative;min-height:690px;display:flex;align-items:center;overflow:hidden;background:var(--forest)}
+    .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 48%;opacity:.47}
+    .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,34,23,.94) 0%,rgba(8,34,23,.78) 47%,rgba(8,34,23,.2) 100%)}
+    .hero-content{position:relative;z-index:1;max-width:760px;padding:95px 0 110px}
+    .hero .eyebrow{color:#e5c57f}
+    .hero h1{color:#fff;margin:19px 0 22px}
+    .hero h1 span{color:#e1bd70}
+    .hero p{color:rgba(255,255,255,.84);font-size:1.1rem;max-width:600px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:32px}
+    .hero-note{display:flex;align-items:center;gap:12px;margin-top:42px;color:rgba(255,255,255,.78);font-size:.88rem}
+    .hero-note strong{color:#fff}
+    .hero-note:before{content:"";width:38px;height:1px;background:var(--gold)}
+
+    /* Points forts */
+    .trust-strip{background:var(--cream);padding:26px 0}
+    .trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+    .trust-item{display:flex;align-items:center;gap:13px}
+    .trust-icon{width:42px;height:42px;flex:0 0 42px;border-radius:50%;display:grid;place-items:center;background:#e8e4d6;color:var(--forest);font-size:1.1rem}
+    .trust-item strong{display:block;color:var(--forest);font-size:.9rem}
+    .trust-item span{display:block;color:var(--muted);font-size:.76rem}
+
+    /* Présentation */
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+    .about-visual{position:relative;padding:0 35px 35px 0}
+    .about-visual img{height:510px;border-radius:var(--radius);box-shadow:var(--shadow)}
+    .experience-card{position:absolute;right:0;bottom:0;background:var(--gold);padding:24px 28px;border-radius:18px;box-shadow:var(--shadow);color:var(--forest)}
+    .experience-card strong{display:block;font:700 2.6rem "Playfair Display",serif;line-height:1}
+    .experience-card span{font-size:.82rem;font-weight:700}
+    .about-copy h2{margin:14px 0 20px}
+    .about-copy>p{margin-bottom:17px}
+    .check-list{list-style:none;padding:0;margin:26px 0 30px;display:grid;gap:13px}
+    .check-list li{display:flex;gap:12px;color:#435047;font-weight:600;font-size:.94rem}
+    .check-list li:before{content:"✓";width:23px;height:23px;flex:0 0 23px;border-radius:50%;display:grid;place-items:center;background:#eaf1e9;color:var(--forest);font-size:.8rem}
+
+    /* Chiffres */
+    .numbers{background:var(--forest);color:#fff;padding:58px 0}
+    .numbers-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:25px;text-align:center}
+    .number strong{display:block;font:700 clamp(2.2rem,4vw,3.4rem) "Playfair Display",serif;color:#e4c47f;line-height:1.1;font-variant-numeric:tabular-nums}
+    .number span{display:block;color:rgba(255,255,255,.78);font-size:.88rem;margin-top:9px}
+
+    /* Solutions */
+    .solutions{background:var(--cream)}
+    .solutions-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .solution-card{background:#fff;border:1px solid #edf0e9;border-radius:20px;overflow:hidden;transition:transform .35s ease,box-shadow .35s ease;box-shadow:0 8px 25px rgba(18,61,43,.04)}
+    .solution-card:hover{transform:translateY(-7px);box-shadow:var(--shadow)}
+    .solution-card img{height:215px;transition:transform .65s cubic-bezier(.2,.7,.2,1)}
+    .solution-card:hover img{transform:scale(1.055)}
+    .solution-body{padding:25px}
+    .solution-body h3{margin-bottom:11px}
+    .solution-body p{font-size:.92rem;min-height:76px}
+    .text-link{display:inline-flex;align-items:center;gap:8px;margin-top:18px;color:var(--forest);font-weight:700;font-size:.88rem}
+    .text-link span{color:var(--gold);font-size:1.2rem}
+
+    /* Partenaire */
+    .partner-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+    .partner-visual{position:relative}
+    .partner-visual img{height:420px;border-radius:var(--radius)}
+    .partner-badge{position:absolute;left:-18px;bottom:24px;background:#fff;padding:17px 21px;border-radius:15px;box-shadow:var(--shadow);font-weight:700;color:var(--forest)}
+    .partner-badge span{display:block;color:var(--gold);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase}
+    .partner-copy h2{margin:14px 0 18px}
+    .partner-copy p{margin-bottom:18px}
+    .partner-copy .btn{margin-top:10px}
+
+    /* Étapes */
+    .process{background:var(--cream)}
+    .process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+    .process-item{padding:30px;background:#fff;border-radius:18px;border:1px solid var(--line)}
+    .process-item b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--forest);color:#e7c77f;font-family:"Playfair Display",serif;font-size:1.2rem;margin-bottom:22px}
+    .process-item h3{margin-bottom:10px}
+    .process-item p{font-size:.92rem}
+
+    /* Contact */
+    .contact{background:var(--forest);color:#fff;position:relative;overflow:hidden}
+    .contact:before{content:"";position:absolute;width:500px;height:500px;border:1px solid rgba(222,190,117,.2);border-radius:50%;right:-160px;top:-230px;box-shadow:0 0 0 55px rgba(222,190,117,.035),0 0 0 110px rgba(222,190,117,.025)}
+    .contact-grid{position:relative;display:grid;grid-template-columns:1fr .85fr;gap:70px;align-items:center}
+    .contact h2{color:#fff;margin:14px 0 18px}
+    .contact-copy>p{color:rgba(255,255,255,.75);max-width:540px}
+    .contact-details{display:grid;gap:18px;margin-top:32px}
+    .contact-line{display:flex;gap:14px;align-items:flex-start}
+    .contact-line i{font-style:normal;color:#e5c57f;font-size:1.15rem}
+    .contact-line strong{display:block;color:#fff;font-size:.9rem}
+    .contact-line span{color:rgba(255,255,255,.72);font-size:.88rem}
+    .contact-panel{background:#fff;border-radius:22px;padding:32px;color:var(--ink);box-shadow:0 25px 70px rgba(0,0,0,.18)}
+    .contact-panel h3{margin-bottom:10px}
+    .contact-panel p{font-size:.92rem;margin-bottom:22px}
+    .contact-panel .btn{width:100%;margin-top:10px}
+    .contact-panel .btn-outline-dark{border:1px solid var(--line);color:var(--forest);background:#fff}
+    .contact-panel .btn-outline-dark:hover{background:var(--cream)}
+
+    /* Pied de page */
+    footer{background:#0b2b1d;color:rgba(255,255,255,.7);padding:28px 0}
+    .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:.8rem}
+    .footer-brand{color:#fff;font-family:"Playfair Display",serif;font-size:1rem}
+    .footer-inner a{color:#e5c57f}
+    .whatsapp-float{position:fixed;right:22px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#25d366;color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.22);font-size:1.55rem;transition:.2s}
+    .whatsapp-float:hover{transform:translateY(-4px) scale(1.04)}
+    :focus-visible{outline:3px solid #d9b76d;outline-offset:3px}
+
+    /* Animations discrètes : apparition au scroll */
+    .js-ready .reveal{opacity:0;transform:translateY(28px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}
+    .js-ready .reveal.is-visible{opacity:1;transform:translateY(0)}
+    .js-ready .reveal-left{opacity:0;transform:translateX(-28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+    .js-ready .reveal-left.is-visible{opacity:1;transform:translateX(0)}
+    .js-ready .reveal-right{opacity:0;transform:translateX(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+    .js-ready .reveal-right.is-visible{opacity:1;transform:translateX(0)}
+    .solution-card,.process-item,.trust-item{will-change:transform}
+    .hero-content .eyebrow{animation:heroFade .8s both}
+    .hero-content h1{animation:heroFade .9s .12s both}
+    .hero-content>p{animation:heroFade .9s .24s both}
+    .hero-actions{animation:heroFade .9s .36s both}
+    .hero-note{animation:heroFade .9s .48s both}
+    @keyframes heroFade{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+
+    @media(prefers-reduced-motion:reduce){
+      .js-ready .reveal,.js-ready .reveal-left,.js-ready .reveal-right{opacity:1!important;transform:none!important;transition:none!important}
+      .hero-content .eyebrow,.hero-content h1,.hero-content>p,.hero-actions,.hero-note{animation:none!important}
+      .solution-card,.solution-card img{transition:none!important}
+    }
+
+    /* Tablettes */
+    @media(max-width:900px){
+      .nav{gap:15px}
+      .nav a{font-size:.82rem}
+      .about-grid,.partner-grid{gap:38px}
+      .solutions-grid{grid-template-columns:repeat(2,1fr)}
+      .contact-grid{gap:35px}
+      .hero{min-height:630px}
+    }
+
+    /* Téléphones */
+    @media(max-width:720px){
+      .container{width:min(100% - 34px,560px)}
+      .topbar-inner{justify-content:center;text-align:center}
+      .topbar-inner span:first-child{display:none}
+      .nav-wrap{height:70px}
+      .menu-btn{display:block}
+      .nav{display:none;position:absolute;left:0;right:0;top:70px;background:#fff;padding:16px 22px 22px;border-bottom:1px solid var(--line);box-shadow:0 18px 25px rgba(0,0,0,.08);align-items:stretch;gap:0;flex-direction:column}
+      .nav.open{display:flex}
+      .nav a{padding:12px 4px;border-bottom:1px solid #f0f1ed;font-size:.94rem}
+      .nav .nav-cta{margin-top:14px;justify-content:center;border:0}
+      .hero{min-height:650px}
+      .hero:after{background:linear-gradient(90deg,rgba(8,34,23,.93),rgba(8,34,23,.67))}
+      .hero-content{padding:80px 0}
+      .hero p{font-size:1rem}
+      .trust-grid{grid-template-columns:repeat(2,1fr);gap:20px}
+      .section{padding:76px 0}
+      .about-grid,.partner-grid,.contact-grid{grid-template-columns:1fr;gap:42px}
+      .about-visual{padding:0 22px 25px 0}
+      .about-visual img{height:390px}
+      .experience-card{padding:18px 22px}
+      .numbers-grid{grid-template-columns:repeat(2,1fr);gap:30px 16px}
+      .solutions-grid{grid-template-columns:1fr}
+      .solution-card img{height:230px}
+      .solution-body p{min-height:0}
+      .partner-visual img{height:340px}
+      .partner-badge{left:10px}
+      .process-grid{grid-template-columns:1fr}
+      .contact-panel{padding:26px}
+      .footer-inner{flex-direction:column;text-align:center}
+      .whatsapp-float{right:16px;bottom:16px;width:54px;height:54px}
+    }
+
+    @media(max-width:390px){
+      .hero-actions .btn{width:100%}
+      .trust-grid{grid-template-columns:1fr}
+      .about-visual img{height:320px}
+      .number strong{font-size:2.2rem}
+    }
+
+    @media(prefers-reduced-motion:reduce){
+      *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Votre partenaire en solutions énergétiques au Sénégal</span>
+      <span>Une question ? <a href="tel:+221339585558">+221 33 958 55 58</a></span>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#accueil" aria-label="Bernasol Afrique, accueil">
+        <span class="brand-mark">B</span>
+        <span class="brand-name">BERNASOL AFRIQUE<small>ÉNERGIE & SOLUTIONS</small></span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+      <nav class="nav" id="mainNav" aria-label="Navigation principale">
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#solutions">Nos solutions</a>
+        <a href="#partenaire">Partenaire</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-primary nav-cta" href="#contact">Demander un devis</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <img class="hero-bg" src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=2000&q=88" alt="Installation de panneaux solaires" fetchpriority="high">
+      <div class="container">
+        <div class="hero-content">
+          <span class="eyebrow">L'énergie au service de vos projets</span>
+          <h1>Votre énergie.<br><span>Votre autonomie.</span><br>Votre avenir.</h1>
+          <p>Bernasol Afrique vous accompagne dans vos projets énergétiques avec des solutions solaires adaptées aux besoins des particuliers et des professionnels au Sénégal.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Parler de mon projet <span>→</span></a>
+            <a class="btn btn-outline" href="#solutions">Découvrir nos solutions</a>
+          </div>
+          <div class="hero-note">Des solutions pensées pour <strong>durablement améliorer votre quotidien.</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <div class="trust-item reveal"><span class="trust-icon">☀</span><div><strong>Énergie solaire</strong><span>Des solutions adaptées</span></div></div>
+        <div class="trust-item reveal"><span class="trust-icon">⌂</span><div><strong>Particuliers & pros</strong><span>Des projets variés</span></div></div>
+        <div class="trust-item reveal"><span class="trust-icon">◈</span><div><strong>Solutions complètes</strong><span>Électricité & thermique</span></div></div>
+        <div class="trust-item reveal"><span class="trust-icon">✓</span><div><strong>Accompagnement</strong><span>De l'étude au projet</span></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="apropos">
+      <div class="container about-grid">
+        <div class="about-visual reveal-left">
+          <img src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1100&q=85" alt="Panneaux solaires installés sur une toiture" loading="lazy">
+          <div class="experience-card"><strong>16+ ans</strong><span>d'expérience</span></div>
+        </div>
+        <div class="about-copy reveal-right">
+          <span class="eyebrow">Qui sommes-nous ?</span>
+          <h2>Des solutions énergétiques pour avancer sereinement.</h2>
+          <p>Bernasol Afrique accompagne ses clients dans leurs projets d'énergie solaire et de solutions énergétiques. Notre objectif : vous aider à identifier une solution cohérente avec vos besoins, votre environnement et votre activité.</p>
+          <p>De l'autoconsommation aux systèmes de stockage, en passant par le pompage et les solutions thermiques, nous proposons plusieurs réponses pour mieux valoriser l'énergie solaire.</p>
+          <ul class="check-list">
+            <li>Des solutions pour les besoins résidentiels et professionnels</li>
+            <li>Un accompagnement adapté à chaque projet</li>
+            <li>Une expertise développée au fil des installations</li>
+          </ul>
+          <a class="btn btn-dark" href="#contact">Échanger avec Bernasol <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="numbers">
+      <div class="container numbers-grid">
+        <div class="number"><strong>16+</strong><span>ans d'expérience</span></div>
+        <div class="number"><strong>2000+</strong><span>installations</span></div>
+        <div class="number"><strong>1000+</strong><span>clients satisfaits</span></div>
+        <div class="number"><strong>3000+</strong><span>heures d'ensoleillement</span></div>
+      </div>
+    </section>
+
+    <section class="section solutions" id="solutions">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Nos domaines d'intervention</span>
+          <h2>Une solution solaire pour chaque besoin.</h2>
+          <p>Découvrez les principales solutions proposées par Bernasol Afrique pour accompagner vos projets résidentiels, agricoles et professionnels.</p>
+        </div>
+        <div class="solutions-grid">
+          <article class="solution-card reveal">
+            <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=900&q=85" alt="Panneaux photovoltaïques" loading="lazy">
+            <div class="solution-body"><h3>Autoconsommation solaire</h3><p>Produisez une partie de l'électricité dont vous avez besoin grâce à une installation solaire adaptée à votre consommation et à votre site.</p><a class="text-link" href="#contact">Parler de ce projet <span>→</span></a></div>
+          </article>
+          <article class="solution-card reveal">
+            <img src="https://images.unsplash.com/photo-1592833159155-c62df1b65634?auto=format&fit=crop&w=900&q=85" alt="Système de stockage par batteries" loading="lazy">
+            <div class="solution-body"><h3>Batteries lithium BSLBATT</h3><p>Découvrez des solutions de stockage destinées à accompagner vos installations solaires et vos besoins en énergie.</p><a class="text-link" href="#partenaire">Découvrir le partenaire <span>→</span></a></div>
+          </article>
+          <article class="solution-card reveal">
+            <img src="https://images.unsplash.com/photo-1473341304170-9711a5a7a088?auto=format&fit=crop&w=900&q=85" alt="Éclairage et alimentation électrique" loading="lazy">
+            <div class="solution-body"><h3>Secours & continuité</h3><p>Étudiez une solution pour maintenir les équipements essentiels alimentés lorsque le réseau électrique est indisponible.</p><a class="text-link" href="#contact">Étudier mon besoin <span>→</span></a></div>
+          </article>
+          <article class="solution-card reveal">
+            <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=900&q=85" alt="Agriculture et irrigation" loading="lazy">
+            <div class="solution-body"><h3>Pompage solaire</h3><p>Valorisez l'énergie solaire pour vos besoins de pompage d'eau, notamment dans les activités agricoles et les sites éloignés.</p><a class="text-link" href="#contact">Parler de mon projet <span>→</span></a></div>
+          </article>
+          <article class="solution-card reveal">
+            <img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=900&q=85" alt="Équipements techniques pour solutions thermiques" loading="lazy">
+            <div class="solution-body"><h3>Chauffe-eau solaire</h3><p>Explorez une solution thermique solaire pour répondre à vos besoins quotidiens en eau chaude.</p><a class="text-link" href="#contact">En savoir plus <span>→</span></a></div>
+          </article>
+          <article class="solution-card reveal">
+            <img src="https://images.unsplash.com/photo-1572331165267-854da2b10ccc?auto=format&fit=crop&w=900&q=85" alt="Piscine extérieure" loading="lazy">
+            <div class="solution-body"><h3>Chauffage solaire piscine</h3><p>Envisagez le chauffage solaire de votre piscine pour profiter plus confortablement de votre installation.</p><a class="text-link" href="#contact">Étudier mon projet <span>→</span></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="partenaire">
+      <div class="container partner-grid">
+        <div class="partner-visual reveal-left">
+          <img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1100&q=85" alt="Installation solaire photovoltaïque" loading="lazy">
+          <div class="partner-badge"><span>Partenaire officiel</span>BSLBATT · Sénégal</div>
+        </div>
+        <div class="partner-copy reveal-right">
+          <span class="eyebrow">Nos solutions de stockage</span>
+          <h2>Le stockage, un atout pour votre installation solaire.</h2>
+          <p>Bernasol Afrique est distributeur officiel BSLBATT au Sénégal. Les batteries lithium peuvent contribuer au stockage de l'énergie produite et accompagner différents types d'installations.</p>
+          <p>Le choix d'une solution dépend notamment de vos équipements, de votre consommation et de l'autonomie recherchée. Parlons de votre projet pour étudier les possibilités adaptées.</p>
+          <a class="btn btn-dark" href="#contact">Demander des informations <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Votre projet en quelques étapes</span>
+          <h2>Un échange simple pour avancer.</h2>
+          <p>Chaque installation répond à un contexte particulier. Un premier échange permet de mieux comprendre votre besoin.</p>
+        </div>
+        <div class="process-grid">
+          <article class="process-item reveal"><b>01</b><h3>Présentez votre besoin</h3><p>Expliquez votre activité, votre site et les équipements que vous souhaitez alimenter ou faire fonctionner.</p></article>
+          <article class="process-item reveal"><b>02</b><h3>Échangeons sur les possibilités</h3><p>Un échange permet de préciser votre besoin et d'orienter l'étude vers une solution adaptée.</p></article>
+          <article class="process-item reveal"><b>03</b><h3>Construisons votre projet</h3><p>Contactez Bernasol Afrique pour discuter des prochaines étapes et des informations nécessaires à votre projet.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal-left">
+          <span class="eyebrow">Parlons de votre projet</span>
+          <h2>Et si votre prochain projet passait au solaire ?</h2>
+          <p>Vous avez un projet résidentiel, agricole ou professionnel ? Contactez Bernasol Afrique pour échanger sur vos besoins et les solutions envisageables.</p>
+          <div class="contact-details">
+            <div class="contact-line"><i>☎</i><div><strong>Téléphone</strong><span>+221 33 958 55 58</span></div></div>
+            <div class="contact-line"><i>✉</i><div><strong>E-mail</strong><span>belapeyre@yahoo.fr</span></div></div>
+            <div class="contact-line"><i>⌖</i><div><strong>Adresse</strong><span>Route de Saly, près de Soléa / Sen Lavage, Ngaparou</span></div></div>
+          </div>
+        </div>
+        <div class="contact-panel reveal-right">
+          <h3>Décrivez-nous votre projet</h3>
+          <p>Un premier message suffit pour engager la discussion. Vous pourrez préciser vos besoins directement avec l'équipe.</p>
+          <a class="btn btn-primary" href="https://wa.me/221771435858?text=Bonjour%20Bernasol%20Afrique%2C%20je%20souhaite%20%C3%A9changer%20sur%20un%20projet%20solaire." target="_blank" rel="noopener">Contacter sur WhatsApp <span>↗</span></a>
+          <a class="btn btn-outline-dark" href="tel:+221339585558">Appeler Bernasol Afrique</a>
+          <a class="btn btn-outline-dark" href="mailto:belapeyre@yahoo.fr?subject=Demande%20d'information%20-%20Bernasol%20Afrique">Envoyer un e-mail</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">BERNASOL AFRIQUE</div>
+      <div>© <span id="year"></span> Bernasol Afrique — Démonstration de proposition digitale.</div>
+      <a href="#accueil">Retour en haut ↑</a>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/221771435858?text=Bonjour%20Bernasol%20Afrique%2C%20je%20souhaite%20des%20informations." target="_blank" rel="noopener" aria-label="Contacter Bernasol Afrique sur WhatsApp">◉</a>
+
+  <script>
+    document.documentElement.classList.add('js-ready');
+
+    // Menu mobile
+    const menuBtn=document.getElementById('menuBtn');
+    const nav=document.getElementById('mainNav');
+
+    menuBtn.addEventListener('click',()=>{
+      const opened=nav.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded',String(opened));
+      menuBtn.setAttribute('aria-label',opened?'Fermer le menu':'Ouvrir le menu');
+      menuBtn.textContent=opened?'×':'☰';
+    });
+
+    nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.setAttribute('aria-label','Ouvrir le menu');
+      menuBtn.textContent='☰';
+    }));
+
+    // Année automatique
+    document.getElementById('year').textContent=new Date().getFullYear();
+
+    // Apparition progressive des contenus au défilement
+    const revealItems=document.querySelectorAll('.reveal,.reveal-left,.reveal-right');
+    const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if(!reduceMotion && 'IntersectionObserver' in window){
+      const revealObserver=new IntersectionObserver((entries,observer)=>{
+        entries.forEach(entry=>{
+          if(entry.isIntersecting){
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },{threshold:0.12,rootMargin:'0px 0px -35px 0px'});
+
+      revealItems.forEach((item,index)=>{
+        if(item.classList.contains('solution-card') || item.classList.contains('process-item') || item.classList.contains('trust-item')){
+          item.style.transitionDelay=(Math.min(index%6,5)*75)+'ms';
+        }
+        revealObserver.observe(item);
+      });
+    }else{
+      revealItems.forEach(item=>item.classList.add('is-visible'));
+    }
+
+    // Compteurs animés
+    const numberElements=document.querySelectorAll('.number strong');
+
+    const numberObserver=('IntersectionObserver' in window && !reduceMotion)
+      ? new IntersectionObserver((entries,observer)=>{
+          entries.forEach(entry=>{
+            if(!entry.isIntersecting)return;
+
+            const el=entry.target;
+            observer.unobserve(el);
+
+            const finalText=el.textContent.trim();
+            const target=parseInt(finalText.replace(/[^\d]/g,''),10);
+
+            if(!Number.isFinite(target))return;
+
+            const suffix=finalText.includes('+')?'+':'';
+            const duration=1300;
+            const start=performance.now();
+
+            const tick=(now)=>{
+              const progress=Math.min((now-start)/duration,1);
+              const eased=1-Math.pow(1-progress,3);
+
+              el.textContent=Math.floor(target*eased).toLocaleString('fr-FR')+suffix;
+
+              if(progress<1){
+                requestAnimationFrame(tick);
+              }else{
+                el.textContent=target.toLocaleString('fr-FR')+suffix;
+              }
+            };
+
+            el.textContent='0'+suffix;
+            requestAnimationFrame(tick);
+          });
+        },{threshold:.55})
+      : null;
+
+    numberElements.forEach(el=>{
+      if(numberObserver)numberObserver.observe(el);
+    });
+  </script>
+</body>
+</html>
